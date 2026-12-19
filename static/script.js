@@ -37,10 +37,15 @@ const getSpeechToText = async (userRecording) => {
 };
 
 const processUserMessage = async (userMessage) => {
+  const language = $("#language-select").val();
   let response = await fetch(baseUrl + "/process-message", {
     method: "POST",
     headers: { Accept: "application/json", "Content-Type": "application/json" },
-    body: JSON.stringify({ userMessage: userMessage, voice: voiceOption }),
+    body: JSON.stringify({
+      userMessage: userMessage,
+      voice: voiceOption,
+      language: language,
+    }),
   });
   response = await response.json();
   console.log(response);

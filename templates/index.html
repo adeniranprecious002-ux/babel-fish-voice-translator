@@ -22,7 +22,7 @@
         <div class="col-12" style="margin-top: 2rem">
           <h1 class="text-center">Voice Assistant</h1>
           <p class="text-center" style="font-size: 20px">
-            Your personal assistant powered by Watsonx's flan-ul2 model and Watson's
+            Your personal assistant powered by Watsonx's Mistral model and Watson's
             Text-to-Speech & Speech-to-Text
           </p>
         </div>
@@ -43,7 +43,8 @@
               >Toggle light/dark mode</label
             >
           </div>
-          <div class="d-inline-block">
+          <!-- Old voice dropdown: hidden, but kept so script.js can still read it -->
+          <div class="d-inline-block" style="display: none !important">
             <label class="voice-options-label" for="voice-options"
               >Choose a Voice</label
             >
@@ -71,6 +72,18 @@
               <option value="es-ES_LauraV3Voice">Laura (Castilian Spanish)</option>
               <option value="es-LA_SofiaV3Voice">Sofia (Latin American Spanish)</option>
               <option value="es-ES_EnriqueV3Voice">Enrique (Castilian Spanish)</option>
+            </select>
+          </div>
+          <!-- New language dropdown -->
+          <div class="d-inline-block">
+            <label class="voice-options-label" for="language-select"
+              >Translate to</label
+            >
+            <select id="language-select">
+              <option value="Spanish">Spanish</option>
+              <option value="French">French</option>
+              <option value="Italian">Italian</option>
+              <option value="Portuguese">Portuguese</option>
             </select>
           </div>
         </div>
@@ -111,4 +124,3 @@
     </div>
   </body>
 </html>
- 
