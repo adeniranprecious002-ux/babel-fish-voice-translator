@@ -4,7 +4,7 @@ A voice translation web app. Speak or type an English sentence, pick a target la
 
 Built on the IBM Skills Network guided project *Babel Fish with LLM STT TTS*, extended with a target-language selector that also picks the matching voice.
 
-[Demo](images/working_app.png) 
+![Demo](images/working_app.png) 
 
 ## How it works
 
